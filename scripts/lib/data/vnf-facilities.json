@@ -1,0 +1,611 @@
+{
+  "updatedAt": "2026-07-13T12:29:49.416Z",
+  "facilities": [
+    {
+      "name": "..............................................21",
+      "waterwayHint": "Jonage entre les PK 0 et 18",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "défini dans les règlements particuliers de",
+      "waterwayHint": "Jonage entre les PK 0 et 18",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "minimal hors",
+      "waterwayHint": "Jonage entre les PK 0 et 18",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "et la hauteur libre en",
+      "waterwayHint": "Jonage entre les PK 0 et 18",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Crêches-sur-Saône",
+      "waterwayHint": "CENTRE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Mâcon",
+      "waterwayHint": "CENTRE",
+      "facilityType": "marina",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Verdun-sur-le-Doubs",
+      "waterwayHint": "Doubs",
+      "facilityType": "marina",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Quai National 215,00 RD 7 Saint-Jean-de-Losne",
+      "waterwayHint": "CENTRE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Lechâtelet 198,30 RD 12 Lechâtelet",
+      "waterwayHint": "CENTRE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Seurre 188,00 RG 76 Seurre",
+      "waterwayHint": "CENTRE",
+      "facilityType": "marina",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Capitainerie du Confluent",
+      "waterwayHint": "CENTRE",
+      "facilityType": "marina",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Gergy 159,40 RD 5 Gergy",
+      "waterwayHint": "CENTRE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Ouroux-sur-Saône 129,40 RG 1 Ouroux-sur-Saône",
+      "waterwayHint": "CENTRE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Gigny-sur-Saône 123,00 RD 15 Gigny-sur-Saône",
+      "waterwayHint": "CENTRE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Tournus (quai de Verdun) 111,80 RD 15 Tournus",
+      "waterwayHint": "CENTRE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Saint-Martin-Belle-Roche 87,90 RD 2 Saint-Martin-Belle-Roche",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Vésines 87,30 RG 4 Vésines",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Saint-Laurent-sur-Saône 80,90 RG 2 Saint-Laurent-sur-Saône",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Mâcon (quai Lamartine) 80,00 RD 6 Mâcon",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Crêches-sur-Saône 72,70 RD 4 Crêches-sur-Saône",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Saint-Symphorien-d'Ancelles 66,00 RD 15 Saint-Symphorien-d'Ancelles",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Thoissey-Chalaronne 63,10 RG 4 Thoissey",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Belleville-en-Beaujolais 54,80 RD 5 Belleville-en-Beaujolais",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Montmerle-sur-Saône 51,70 RG 7 Montmerle-sur-Saône",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Jassans-Riottier 40,60 RG 8 Jassans-Riottier",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Anse - Port Saint-Bernard 35,00 RD 4 Anse",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Trévoux 31,30 RG 7 Trévoux",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Saint-Germain-au-Mont-d'Or 23,00 RD 2 Saint-Germain-au-Mont-d'Or",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Curis-au-Mont-d'Or 21,80 RG 2 Curis-au-Mont-d'Or",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Neuville-sur-Saône 20,50 RG 4 Neuville-sur-Saône",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Fleurieu-sur-Saône 18,00 RG 3 Fleurieu-sur-Saône",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Rochetaillée-sur-Saône 16,40 RG 2 Rochetaillée-sur-Saône",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Couzon-au-Mont-d'Or 16,23 RD 1 Saint-Romain-au-Mont-d'Or",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Fontaines-sur-Saône 15,30 RG 2 Fontaines-sur-Saône",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Collonges-au-Mont-d'Or 12,10 RD 2 Collonges-au-Mont-d'Or",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Lyon (Île Barbe) 9,68 RD 2 Lyon",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Caluire-et-Cuire 9,40 RG 1 Caluire-et-Cuire",
+      "waterwayHint": "Pont-de-Vaux",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Fleurieu-",
+      "waterwayHint": "CENTRE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "des",
+      "waterwayHint": "BARCARIN",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "est de",
+      "waterwayHint": "et écluse d",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "côté rive gauche et de 4,25 mètres de mouillage côté rive droite. En conséquence",
+      "waterwayHint": "fuite de Beaucaire",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Givors 18,4 Droite 10 0 Accueil de bateaux de 6 m maxi",
+      "waterwayHint": "BARCARIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Chasse-",
+      "waterwayHint": "BARCARIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Sainte-",
+      "waterwayHint": "BARCARIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Saint-",
+      "waterwayHint": "BARCARIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Tournon-",
+      "waterwayHint": "BARCARIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Viviers 165,8 Droite 18 2 < 15 m (avec ancrage) Pontons",
+      "waterwayHint": "BARCARIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "d'Aramon) en rive droite, une digue immergée longitudinale limite le",
+      "waterwayHint": "Salaise-sur-Sanne",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "est donné par référence au 0 NGF sauf pour le bief entre Beaucaire et l'écluse d",
+      "waterwayHint": "RHÔNE À SÈTE",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "est donné par référence à la retenue normale qui est de + 3,86 mètres NGF",
+      "waterwayHint": "RHÔNE À SÈTE",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "dite du Pilou -",
+      "waterwayHint": "RHÔNE À SÈTE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "- Quai Caramus -",
+      "waterwayHint": "RHÔNE À SÈTE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "- Quai des jouteurs -",
+      "waterwayHint": "RHÔNE À SÈTE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "- Quai Voltaire -",
+      "waterwayHint": "RHÔNE À SÈTE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "- Quai Jean-Jacques",
+      "waterwayHint": "RHÔNE À SÈTE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Frontignan d'une capacité d'accueil totale portée à 86",
+      "waterwayHint": "RHÔNE À SÈTE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "plaisance de Frontignan",
+      "waterwayHint": "Rhône à Sète",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "n'est",
+      "waterwayHint": "JONAGE",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "est calculé par rapport aux plus basses eaux navigables (PBEN)",
+      "waterwayHint": "JONAGE",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "n'est garanti",
+      "waterwayHint": "JONAGE",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Lyon (Cité Internationale) 7,0 Gauche 1 Lyon",
+      "waterwayHint": "JONAGE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Groslée 85,0 Droite 4 Groslée",
+      "waterwayHint": "JONAGE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Brégnier-Cordon 94,2 Droite 6 Brégnier-Cordon",
+      "waterwayHint": "JONAGE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Virignin 120,0 Gauche 8 Virignin",
+      "waterwayHint": "JONAGE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Belley 122,1 Droite 8 Belley",
+      "waterwayHint": "JONAGE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Cressin-Rochefort 127,9 Droite 4 Cressin-Rochefort",
+      "waterwayHint": "JONAGE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Lavours 132,3 Droite 5 Lavours",
+      "waterwayHint": "JONAGE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Seyssel 150,0 Gauche 3 Seyssel",
+      "waterwayHint": "JONAGE",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Montbéliard 164,3 Droite 30 Montbéliard",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "marina",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "L'Isle-sur-le-Doubs 140,9 Droite 8 L'Isle-sur-le-Doubs",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "L'Isle-sur-le-Doubs (avenue Foch) 140,5 Droite 4 L'Isle-sur-le-Doubs",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Clerval 126,6 Gauche 4 Clerval (1)",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Baume-les-Dames 109,4 Gauche 20 Baume-les-Dames",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Laissey 95,8 Droite 2 Laissey",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Deluz 92,4 Gauche 30 Deluz",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Novillars 86,5 Droite 3 Novillars",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Moulin Saint-Paul 74,0 Droite 25 Besançon",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "la Cité des Arts et de la Culture 74,0 Gauche 20 Besançon",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Tarragnoz 73,6 Gauche 5 Besançon",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Thoraise 59,2 Gauche 2 Thoraise",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Saint-Vit 45,6 Gauche 6 Salans",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Ranchot 39,3 Droite et",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Rochefort-sur-Nenon 26,1 Droite 4 Rochefort-sur-Nenon",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Dole 18,6 Droite 35 Dole",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "marina",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Choisey 14,5 Droite 4 Choisey",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Damparis 10,5 Droite 6 Damparis",
+      "waterwayHint": "RHÔNE AU RHIN",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "est de 1,80 m",
+      "waterwayHint": "entre",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "est de 2,20 m",
+      "waterwayHint": "entre",
+      "facilityType": "mooring",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Corre 407,0 Droite 85 Corre",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "marina",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Montureux-lès-Baulay 384,4 Gauche 3 Montureux-lès-Baulay",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Saône Valley 349,0 Gauche 7 Traves",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Ray-sur-Saône 325,0 Droite 5 Ray-sur-Saône",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "la plage de Gray 284,0 Gauche 10 Gray",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Port-Saint-Martin 281,0 Droite 12 Arc-lès-Gray",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Velet 278.7 Gauche 2 Velet",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Mantoche 276,3 Droite 12 Mantoche",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Broye-Aubigney-Montseugny 260,4 Gauche 3 Broye-Aubigney-Montseugny",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Pontailler-sur-Saône 251,5 Droite 6 Pontailler-sur-Saône",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "Lamarche-sur-Saône 245,7 Droite 4 Lamarche-sur-Saône",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "d'Auxonne 233,3 Droite 29 Auxonne",
+      "waterwayHint": "et sur les dépendances",
+      "facilityType": "halt",
+      "sourcePdf": "rhone-saone"
+    },
+    {
+      "name": "et la circulation des navires et engins sur l'Etang de Thau –arrêté préfectoral",
+      "waterwayHint": "des Deux Mers et ses embranchements",
+      "facilityType": "mooring",
+      "sourcePdf": "sud-ouest"
+    }
+  ]
+}
